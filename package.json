@@ -1,0 +1,40 @@
+{
+  "name": "xhs-real-keywords",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Collect evidence-backed Xiaohongshu and Rednote keywords from real search pages.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lsuyu899-tech/xhs-real-keywords.git"
+  },
+  "homepage": "https://github.com/lsuyu899-tech/xhs-real-keywords#readme",
+  "bugs": {
+    "url": "https://github.com/lsuyu899-tech/xhs-real-keywords/issues"
+  },
+  "keywords": [
+    "xiaohongshu",
+    "xhs",
+    "rednote",
+    "小红书",
+    "关键词",
+    "keyword-research",
+    "seo",
+    "search-suggestions",
+    "content-research",
+    "playwright",
+    "codex-skill"
+  ],
+  "bin": {
+    "xhs-real-keywords": "./src/collect-xhs-keywords.mjs"
+  },
+  "scripts": {
+    "collect": "node src/collect-xhs-keywords.mjs",
+    "install:browsers": "playwright install chromium",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "playwright": "^1.57.0"
+  },
+  "devDependencies": {}
+}
